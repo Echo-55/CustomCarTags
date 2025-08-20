@@ -1,0 +1,12 @@
+{
+  "Id": "CustomCarTags",
+  "DisplayName": "Custom Car Tags",
+  "Author": "Echo55",
+  "Version": "1.0.0",
+  "ManagerVersion": "0.32.4",
+  "GameVersion": "2025.1.0",
+  "Requirements": [],
+  "LoadAfter": [],
+  "AssemblyName": "CustomCarTags.dll",
+  "EntryMethod": "CustomCarTags.Main.Load"
+}
